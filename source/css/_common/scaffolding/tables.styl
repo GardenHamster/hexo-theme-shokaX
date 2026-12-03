@@ -9,13 +9,13 @@
     margin: 0 0 1.25rem 0;
     width: 100%;
     overflow: auto;
-
+    
     tbody tr {
-      &:nth-of-type(even) {
+      &:nth-of-type(odd) {
         background: var(--grey-0);
       }
 
-      &:hover {
+      &:nth-of-type(even) {
         background: var(--grey-2);
       }
     }
@@ -29,13 +29,13 @@
 
     th, td {
       border: .0625rem solid var(--grey-3);
-      border-bottom: .1875rem solid var(--grey-3);
     }
 
     th {
       font-weight: 700;
       padding-bottom: .625rem;
-      text-align: center;
+      text-align: left !important;
+      background: var(--grey-2);
     }
 
     td {
