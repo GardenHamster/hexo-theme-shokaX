@@ -114,7 +114,7 @@ export const siteRefresh = async (reload) => {
     const comment = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          if (__shokax_waline__) {
+          if (__shokax_waline__ && document.getElementById('comments')) {
             import('../components/comments').then(({ walinePageview, walineComment }) => {
               walinePageview()
               walineComment()
