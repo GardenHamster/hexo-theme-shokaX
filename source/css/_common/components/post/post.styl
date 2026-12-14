@@ -17,6 +17,29 @@
   }
 }
 
+article .md ul{
+  list-style: none;
+  padding: 0.3em 0.1em 0.3em 2em;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border-radius: 10px;
+  box-shadow:
+      0 4px 12px rgba(0, 0, 0, 0.03),
+      inset 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+article .md ul li::before{
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background: #FF69B4;
+  margin-right: 16px;
+  box-shadow: 0 0 4px rgba(255, 182, 193, 0.6);
+  flex-shrink: 0;
+}
+
 
 @import 'breadcrumb';
 @import 'header';
