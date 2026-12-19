@@ -17,7 +17,7 @@
   }
 }
 
-article .md ul{
+article .md ul:not(.quiz ul,ul ul,ol ul,dl ul){
   list-style: none;
   padding: 0.3em 0.8em 0.3em 2em;
   background: rgba(255, 255, 255, 0.1);
@@ -29,7 +29,7 @@ article .md ul{
       inset 0 0 10px rgba(255, 255, 255, 0.1);
 }
 
-article .md ul li::before{
+article .md ul li:not(.quiz ul,ul ul,ol ul,dl ul)::before{
   content: '';
   display: inline-block;
   width: 6px;
